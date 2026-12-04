@@ -33,7 +33,7 @@
     "tailwind-merge": "^2.1.0",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5.3.3",
-    "vite": "^5.0.7"
+    "vite": "^8.4.0"
   },
   "devDependencies": {
     "@types/node": "^20.10.4",
