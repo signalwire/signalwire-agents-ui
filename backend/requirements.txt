@@ -27,7 +27,7 @@ httpx==0.25.2
 PyJWT==2.8.0
 
 # JSON handling
-orjson==3.9.10
+orjson==3.13.0
 
 # System monitoring
 psutil==5.9.6
